@@ -1,0 +1,679 @@
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.2 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csim_design -quiet 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch GCC as the compiler.
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-111] Finished Command csim_design CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 398.741 seconds; current allocated memory: 187.969 MB.
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.2 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.317 seconds; current allocated memory: 967.456 MB.
+INFO: [HLS 200-10] Analyzing design file 'lenet_hls/net.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 124.968 seconds; current allocated memory: 189.213 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 214-178] Inlining function 'float conv_kernal<float, float, float, 5ul, 5ul>(float const (&) [5ul][5ul], float const (&) [5ul][5ul])' into 'void _conv_relu<float, float, float, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>(float const (&) [32ul][32ul], float const (&) [5ul][5ul], float (&) [28ul][28ul])' (lenet_hls/op.h:148:0)
+INFO: [HLS 214-178] Inlining function 'void _conv_relu<float, float, float, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>(float const (&) [32ul][32ul], float const (&) [5ul][5ul], float (&) [28ul][28ul])' into 'void conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>(float const (&) [1ul][32ul][32ul], float const (&) [6ul][1ul][5ul][5ul], float const*, float (&) [6ul][28ul][28ul])' (lenet_hls/op.h:101:0)
+INFO: [HLS 214-178] Inlining function 'float relu<float>(float)' into 'void conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>(float const (&) [1ul][32ul][32ul], float const (&) [6ul][1ul][5ul][5ul], float const*, float (&) [6ul][28ul][28ul])' (lenet_hls/op.h:101:0)
+INFO: [HLS 214-178] Inlining function 'float conv_kernal<float, float, float, 5ul, 5ul>(float const (&) [5ul][5ul], float const (&) [5ul][5ul])' into 'void _conv_relu<float, float, float, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>(float const (&) [14ul][14ul], float const (&) [5ul][5ul], float (&) [10ul][10ul])' (lenet_hls/op.h:148:0)
+INFO: [HLS 214-178] Inlining function 'void _conv_relu<float, float, float, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>(float const (&) [14ul][14ul], float const (&) [5ul][5ul], float (&) [10ul][10ul])' into 'void conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>(float const (&) [6ul][14ul][14ul], float const (&) [16ul][6ul][5ul][5ul], float const*, float (&) [16ul][10ul][10ul])' (lenet_hls/op.h:101:0)
+INFO: [HLS 214-178] Inlining function 'float relu<float>(float)' into 'void conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>(float const (&) [6ul][14ul][14ul], float const (&) [16ul][6ul][5ul][5ul], float const*, float (&) [16ul][10ul][10ul])' (lenet_hls/op.h:101:0)
+INFO: [HLS 214-178] Inlining function 'float relu<float>(float)' into 'void fc_relu<float, float, float, 400ul, 120ul>(float (&) [400ul], float const (&) [120ul][400ul], float const (&) [120ul], float (&) [120ul])' (lenet_hls/op.h:234:0)
+INFO: [HLS 214-178] Inlining function 'float relu<float>(float)' into 'void fc_relu<float, float, float, 120ul, 84ul>(float (&) [120ul], float const (&) [84ul][120ul], float const (&) [84ul], float (&) [84ul])' (lenet_hls/op.h:234:0)
+INFO: [HLS 214-178] Inlining function 'void preprocess<unsigned char, float, 32ul, 32ul>(unsigned char const (&) [32ul][32ul], float (&) [1][32ul][32ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'void maxpooling<float, 6ul, 28ul, 28ul, 14ul, 14ul>(float const (&) [6ul][28ul][28ul], unsigned long, unsigned long, float (&) [6ul][14ul][14ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'void maxpooling<float, 16ul, 10ul, 10ul, 5ul, 5ul>(float const (&) [16ul][10ul][10ul], unsigned long, unsigned long, float (&) [16ul][5ul][5ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'void flatten<float, 16ul, 5ul, 5ul, 400ul>(float (&) [16ul][5ul][5ul], float (&) [400ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'void fc_relu<float, float, float, 400ul, 120ul>(float (&) [400ul], float const (&) [120ul][400ul], float const (&) [120ul], float (&) [120ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'void fc_relu<float, float, float, 120ul, 84ul>(float (&) [120ul], float const (&) [84ul][120ul], float const (&) [84ul], float (&) [84ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'void fc<float, float, float, 84ul, 10ul>(float (&) [84ul], float const (&) [10ul][84ul], float const (&) [10ul], float (&) [10ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-178] Inlining function 'unsigned long max_idx<float, 10ul>(float const (&) [10ul])' into 'lenet(unsigned char (&) [32][32])' (lenet_hls/net.cpp:7:0)
+INFO: [HLS 214-115] Multiple burst reads of length 1024 and bit width 8 in loop 'preprocess_0'(lenet_hls/op.h:64:5) has been inferred on port 'gmem' (lenet_hls/op.h:64:5)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 86.58 seconds; current allocated memory: 192.224 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.081 seconds; current allocated memory: 192.225 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 31 seconds. CPU system time: 0 seconds. Elapsed time: 31.656 seconds; current allocated memory: 207.176 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 31 seconds. CPU system time: 0 seconds. Elapsed time: 31.485 seconds; current allocated memory: 206.895 MB.
+INFO: [XFORM 203-510] Pipelining loop 'conv_initialzie_acc_1' (lenet_hls/op.h:112) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_initialize_line_buffer_1' (lenet_hls/op.h:160) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_1' (lenet_hls/op.h:170) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_acc_2' (lenet_hls/op.h:125) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_bias_1' (lenet_hls/op.h:135) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_initialzie_acc_1' (lenet_hls/op.h:112) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_1' (lenet_hls/op.h:170) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_acc_2' (lenet_hls/op.h:125) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_initialize_line_buffer_1' (lenet_hls/op.h:160) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'conv_bias_1' (lenet_hls/op.h:135) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'Loop-2' in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'preprocess_1' (lenet_hls/op.h:67) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'maxpooling_2' (lenet_hls/op.h:205) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'maxpooling_2' (lenet_hls/op.h:205) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_278_3' (lenet_hls/op.h:273) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'Loop-7' in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'fc_1' (lenet_hls/op.h:241) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_246_1' (lenet_hls/op.h:246) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'Loop-10' in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'fc_1' (lenet_hls/op.h:241) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_246_1' (lenet_hls/op.h:246) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'Loop-13' in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'fc_0' (lenet_hls/op.h:257) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_265_1' (lenet_hls/op.h:265) in function 'lenet' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'max_idx' (lenet_hls/op.h:290) in function 'lenet' automatically.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'maxpooling_2' (lenet_hls/op.h:205) in function 'lenet' for pipelining.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'maxpooling_2' (lenet_hls/op.h:205) in function 'lenet' for pipelining.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'fc_0' (lenet_hls/op.h:257) in function 'lenet' for pipelining.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'conv_1' (lenet_hls/op.h:170) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' for pipelining.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'conv_1' (lenet_hls/op.h:170) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' for pipelining.
+INFO: [HLS 200-489] Unrolling loop 'maxpooling_3' (lenet_hls/op.h:205) in function 'lenet' completely with a factor of 2.
+INFO: [HLS 200-489] Unrolling loop 'maxpooling_4' (lenet_hls/op.h:205) in function 'lenet' completely with a factor of 2.
+INFO: [HLS 200-489] Unrolling loop 'fc_1' (lenet_hls/op.h:260) in function 'lenet' completely with a factor of 10.
+INFO: [HLS 200-489] Unrolling loop 'conv_shift_window_buffer_0' (lenet_hls/op.h:173) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'conv_shift_window_buffer_1' (lenet_hls/op.h:185) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' completely with a factor of 4.
+INFO: [HLS 200-489] Unrolling loop 'conv_kernal_0' (lenet_hls/op.h:78) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'conv_kernal_1' (lenet_hls/op.h:78) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'conv_shift_window_buffer_0' (lenet_hls/op.h:173) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'conv_shift_window_buffer_1' (lenet_hls/op.h:185) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' completely with a factor of 4.
+INFO: [HLS 200-489] Unrolling loop 'conv_kernal_0' (lenet_hls/op.h:78) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'conv_kernal_1' (lenet_hls/op.h:78) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' completely with a factor of 5.
+INFO: [XFORM 203-102] Partitioning array 'img_preprocessed' (lenet_hls/net.cpp:11) in dimension 1 automatically.
+INFO: [XFORM 203-102] Partitioning array 'fc3_weights' in dimension 1 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv2_weights' in dimension 3 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv2_weights.0' in dimension 3 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv2_weights.1' in dimension 3 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv2_weights.2' in dimension 3 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv2_weights.3' in dimension 3 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv2_weights.4' in dimension 3 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights' in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights.0' in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights.0.0' in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights.0.1' in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights.0.2' in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights.0.3' in dimension 2 automatically.
+INFO: [XFORM 203-102] Partitioning array 'conv1_weights.0.4' in dimension 2 automatically.
+INFO: [XFORM 203-101] Partitioning array 'window_buffer.1'  in dimension 1 completely.
+INFO: [XFORM 203-101] Partitioning array 'line_buffer.1'  in dimension 1 completely.
+INFO: [XFORM 203-101] Partitioning array 'window_buffer'  in dimension 1 completely.
+INFO: [XFORM 203-101] Partitioning array 'line_buffer'  in dimension 1 completely.
+INFO: [XFORM 203-101] Partitioning array 'window_buffer.1'  in dimension 2 completely.
+INFO: [XFORM 203-101] Partitioning array 'line_buffer.1'  in dimension 2 completely.
+INFO: [XFORM 203-101] Partitioning array 'window_buffer'  in dimension 2 completely.
+INFO: [XFORM 203-101] Partitioning array 'line_buffer'  in dimension 2 completely.
+WARNING: [ANALYSIS 214-31] The program may have out of bound access of array variable 'img_preprocessed[0]' in function 'lenet'.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 32 seconds. CPU system time: 1 seconds. Elapsed time: 34.307 seconds; current allocated memory: 231.328 MB.
+INFO: [XFORM 203-541] Flattening a loop nest 'preprocess_0' (lenet_hls/op.h:64:17) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'maxpooling_1' (lenet_hls/op.h:210:21) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'maxpooling_0' (lenet_hls/op.h:207:17) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'maxpooling_1' (lenet_hls/op.h:210:21) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'maxpooling_0' (lenet_hls/op.h:207:17) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_276_2' (lenet_hls/op.h:273:12) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_274_1' (lenet_hls/op.h:274:35) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'fc_0' (lenet_hls/op.h:238:14) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'fc_0' (lenet_hls/op.h:238:14) in function 'lenet'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_initialzie_acc_0' (lenet_hls/op.h:109:21) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_initialize_line_buffer_0' (lenet_hls/op.h:157:17) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_0' (lenet_hls/op.h:167:17) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_acc_1' (lenet_hls/op.h:122:25) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>'.
+WARNING: [HLS 200-960] Cannot flatten loop 'conv_acc_0' (lenet_hls/op.h:118:21) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' more than one sub loop.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_bias_0' (lenet_hls/op.h:132:21) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>'.
+WARNING: [HLS 200-960] Cannot flatten loop 'conv_oc' (lenet_hls/op.h:106:17) in function 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' more than one sub loop.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_initialzie_acc_0' (lenet_hls/op.h:109:21) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_initialize_line_buffer_0' (lenet_hls/op.h:157:17) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_0' (lenet_hls/op.h:167:17) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_acc_1' (lenet_hls/op.h:122:25) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>'.
+INFO: [XFORM 203-541] Flattening a loop nest 'conv_bias_0' (lenet_hls/op.h:132:21) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>'.
+WARNING: [HLS 200-960] Cannot flatten loop 'conv_oc' (lenet_hls/op.h:106:17) in function 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' more than one sub loop.
+INFO: [HLS 200-472] Inferring partial write operation for 'img_preprocessed[0]' 
+INFO: [HLS 200-472] Inferring partial write operation for 'img_preprocessed[0]' (lenet_hls/op.h:69:29)
+INFO: [HLS 200-472] Inferring partial write operation for 'pool1_rst' (lenet_hls/op.h:226:33)
+INFO: [HLS 200-472] Inferring partial write operation for 'pool2_rst' (lenet_hls/op.h:226:33)
+INFO: [HLS 200-472] Inferring partial write operation for 'flattened' (lenet_hls/op.h:280:27)
+INFO: [HLS 200-472] Inferring partial write operation for 'out_tmp.2' 
+INFO: [HLS 200-472] Inferring partial write operation for 'out_tmp.2' (lenet_hls/op.h:243:18)
+INFO: [HLS 200-472] Inferring partial write operation for 'fc1_relu_rst' (lenet_hls/op.h:247:16)
+INFO: [HLS 200-472] Inferring partial write operation for 'out_tmp.1' 
+INFO: [HLS 200-472] Inferring partial write operation for 'out_tmp.1' (lenet_hls/op.h:243:18)
+INFO: [HLS 200-472] Inferring partial write operation for 'fc2_relu_rst' (lenet_hls/op.h:247:16)
+INFO: [HLS 200-472] Inferring partial write operation for 'out_tmp' 
+INFO: [HLS 200-472] Inferring partial write operation for 'out_tmp' (lenet_hls/op.h:262:18)
+INFO: [HLS 200-472] Inferring partial write operation for 'final_rst' (lenet_hls/op.h:266:16)
+INFO: [HLS 200-472] Inferring partial write operation for '_conv_acc' (lenet_hls/op.h:114:33)
+INFO: [HLS 200-472] Inferring partial write operation for '_conv_out' (lenet_hls/op.h:193:48)
+INFO: [HLS 200-472] Inferring partial write operation for '_conv_acc' (lenet_hls/op.h:127:37)
+INFO: [HLS 200-472] Inferring partial write operation for 'output' (lenet_hls/op.h:137:33)
+INFO: [HLS 200-472] Inferring partial write operation for '_conv_acc.1' (lenet_hls/op.h:114:33)
+INFO: [HLS 200-472] Inferring partial write operation for '_conv_out.1' (lenet_hls/op.h:193:48)
+INFO: [HLS 200-472] Inferring partial write operation for '_conv_acc.1' (lenet_hls/op.h:127:37)
+INFO: [HLS 200-472] Inferring partial write operation for 'output' (lenet_hls/op.h:137:33)
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 18 seconds. CPU system time: 0 seconds. Elapsed time: 19.893 seconds; current allocated memory: 261.063 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'lenet' ...
+WARNING: [SYN 201-103] Legalizing function name 'conv_relu<float, float, float, 1ul, 6ul, 32ul, 32ul, 5ul, 5ul, 28ul, 28ul>' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s'.
+WARNING: [SYN 201-103] Legalizing function name 'conv_relu<float, float, float, 6ul, 16ul, 14ul, 14ul, 5ul, 5ul, 10ul, 10ul>' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'conv_initialzie_acc_0_conv_initialzie_acc_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'conv_initialzie_acc_0_conv_initialzie_acc_1'
+INFO: [SCHED 204-61] Pipelining loop 'conv_initialize_line_buffer_0_conv_initialize_line_buffer_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'conv_initialize_line_buffer_0_conv_initialize_line_buffer_1'
+INFO: [SCHED 204-61] Pipelining loop 'conv_0_conv_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 132, loop 'conv_0_conv_1'
+INFO: [SCHED 204-61] Pipelining loop 'conv_acc_1_conv_acc_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 9, loop 'conv_acc_1_conv_acc_2'
+INFO: [SCHED 204-61] Pipelining loop 'conv_bias_0_conv_bias_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 11, loop 'conv_bias_0_conv_bias_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.569 seconds; current allocated memory: 264.822 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 1.261 seconds; current allocated memory: 269.775 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'conv_initialzie_acc_0_conv_initialzie_acc_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'conv_initialzie_acc_0_conv_initialzie_acc_1'
+INFO: [SCHED 204-61] Pipelining loop 'conv_initialize_line_buffer_0_conv_initialize_line_buffer_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'conv_initialize_line_buffer_0_conv_initialize_line_buffer_1'
+INFO: [SCHED 204-61] Pipelining loop 'conv_0_conv_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 132, loop 'conv_0_conv_1'
+INFO: [SCHED 204-61] Pipelining loop 'conv_acc_1_conv_acc_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 9, loop 'conv_acc_1_conv_acc_2'
+INFO: [SCHED 204-61] Pipelining loop 'conv_bias_0_conv_bias_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 11, loop 'conv_bias_0_conv_bias_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.904 seconds; current allocated memory: 271.986 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.167 seconds; current allocated memory: 275.166 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'lenet' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP48 latency (root=mul_ln243) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [SCHED 204-61] Pipelining loop 'preprocess_0_preprocess_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 70, loop 'preprocess_0_preprocess_1'
+INFO: [SCHED 204-61] Pipelining loop 'maxpooling_0_maxpooling_1_maxpooling_2'.
+WARNING: [HLS 200-885] Unable to schedule 'load' operation ('conv1_relu_rst_load_2', lenet_hls/op.h:222) on array 'conv1_relu_rst' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'conv1_relu_rst'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 13, loop 'maxpooling_0_maxpooling_1_maxpooling_2'
+INFO: [SCHED 204-61] Pipelining loop 'maxpooling_0_maxpooling_1_maxpooling_2'.
+WARNING: [HLS 200-885] Unable to schedule 'load' operation ('conv2_relu_rst_load_2', lenet_hls/op.h:222) on array 'conv2_relu_rst' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'conv2_relu_rst'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 13, loop 'maxpooling_0_maxpooling_1_maxpooling_2'
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_274_1_VITIS_LOOP_276_2_VITIS_LOOP_278_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'VITIS_LOOP_274_1_VITIS_LOOP_276_2_VITIS_LOOP_278_3'
+INFO: [SCHED 204-61] Pipelining loop 'Loop 6'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'Loop 6'
+INFO: [SCHED 204-61] Pipelining loop 'fc_0_fc_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 15, loop 'fc_0_fc_1'
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_246_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 10, loop 'VITIS_LOOP_246_1'
+INFO: [SCHED 204-61] Pipelining loop 'Loop 9'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'Loop 9'
+INFO: [SCHED 204-61] Pipelining loop 'fc_0_fc_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 13, loop 'fc_0_fc_1'
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_246_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 10, loop 'VITIS_LOOP_246_1'
+INFO: [SCHED 204-61] Pipelining loop 'Loop 12'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'Loop 12'
+INFO: [SCHED 204-61] Pipelining loop 'fc_0'.
+WARNING: [HLS 200-880] The II Violation in module 'lenet' (loop 'fc_0'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between 'store' operation ('out_tmp_addr_2_write_ln262', lenet_hls/op.h:262) of variable 'add_i3', lenet_hls/op.h:262 on array 'out_tmp', lenet_hls/op.h:255 and 'load' operation ('out_tmp_load_1', lenet_hls/op.h:262) on array 'out_tmp', lenet_hls/op.h:255.
+WARNING: [HLS 200-880] The II Violation in module 'lenet' (loop 'fc_0'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 1) between 'store' operation ('out_tmp_addr_2_write_ln262', lenet_hls/op.h:262) of variable 'add_i3', lenet_hls/op.h:262 on array 'out_tmp', lenet_hls/op.h:255 and 'load' operation ('out_tmp_load_1', lenet_hls/op.h:262) on array 'out_tmp', lenet_hls/op.h:255.
+WARNING: [HLS 200-880] The II Violation in module 'lenet' (loop 'fc_0'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 1) between 'store' operation ('out_tmp_addr_2_write_ln262', lenet_hls/op.h:262) of variable 'add_i3', lenet_hls/op.h:262 on array 'out_tmp', lenet_hls/op.h:255 and 'load' operation ('out_tmp_load_1', lenet_hls/op.h:262) on array 'out_tmp', lenet_hls/op.h:255.
+WARNING: [HLS 200-880] The II Violation in module 'lenet' (loop 'fc_0'): Unable to enforce a carried dependence constraint (II = 4, distance = 1, offset = 1) between 'store' operation ('out_tmp_addr_2_write_ln262', lenet_hls/op.h:262) of variable 'add_i3', lenet_hls/op.h:262 on array 'out_tmp', lenet_hls/op.h:255 and 'load' operation ('out_tmp_load_1', lenet_hls/op.h:262) on array 'out_tmp', lenet_hls/op.h:255.
+WARNING: [HLS 200-880] The II Violation in module 'lenet' (loop 'fc_0'): Unable to enforce a carried dependence constraint (II = 7, distance = 1, offset = 1) between 'store' operation ('out_tmp_addr_2_write_ln262', lenet_hls/op.h:262) of variable 'add_i3', lenet_hls/op.h:262 on array 'out_tmp', lenet_hls/op.h:255 and 'load' operation ('out_tmp_load_1', lenet_hls/op.h:262) on array 'out_tmp', lenet_hls/op.h:255.
+WARNING: [HLS 200-885] Unable to schedule 'store' operation ('out_tmp_addr_10_write_ln262', lenet_hls/op.h:262) of variable 'add_i3_8', lenet_hls/op.h:262 on array 'out_tmp', lenet_hls/op.h:255 due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'out_tmp'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 10, Depth = 21, loop 'fc_0'
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_265_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 8, loop 'VITIS_LOOP_265_1'
+INFO: [SCHED 204-61] Pipelining loop 'max_idx'.
+WARNING: [HLS 200-880] The II Violation in module 'lenet' (loop 'max_idx'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between 'and' operation ('and_ln294_1', lenet_hls/op.h:294) and 'fcmp' operation ('tmp_31', lenet_hls/op.h:294).
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 5, loop 'max_idx'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 3.174 seconds; current allocated memory: 277.362 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 2.057 seconds; current allocated memory: 280.818 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_0_0' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighbkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_0_1' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighcud' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_0_2' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighdEe' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_0_3' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weigheOg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_0_4' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighfYi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_1_0' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighg8j' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_1_1' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighhbi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_1_2' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighibs' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_1_3' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighjbC' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_1_4' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighkbM' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_2_0' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighlbW' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_2_1' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighmb6' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_2_2' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighncg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_2_3' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighocq' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_2_4' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighpcA' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_3_0' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighqcK' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_3_1' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighrcU' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_3_2' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighsc4' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_3_3' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weightde' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_3_4' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighudo' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_4_0' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighvdy' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_4_1' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighwdI' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_4_2' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighxdS' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_4_3' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighyd2' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weights_0_4_4' to 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighzec' due to the length limit 80
+WARNING: [RTGEN 206-101] Register 'window_buffer_16_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_16_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_16_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_16_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_14' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_15' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_16' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_17' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_18' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_19' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_20' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_21' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_22' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_23' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_24' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_25' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_26' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_27' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_28' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_29' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_30' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_3_31' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_2_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_2_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_2_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_2_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_14' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_15' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_16' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_17' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_18' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_19' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_20' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_21' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_22' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_23' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_24' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_25' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_26' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_27' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_28' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_29' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_30' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_4_31' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_3_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_3_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_3_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_3_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_4_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_4_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_4_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_4_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_14' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_15' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_16' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_17' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_18' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_19' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_20' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_21' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_22' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_23' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_24' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_25' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_26' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_27' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_28' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_29' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_30' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_17_31' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_0_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_0_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_0_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_0_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_14' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_15' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_16' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_17' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_18' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_19' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_20' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_21' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_22' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_23' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_24' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_25' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_26' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_27' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_28' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_29' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_30' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_2_31' is power-on initialization.
+INFO: [RTGEN 206-104] Estimated max fanout for 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s' is 17323 from HDL expression: (1'b0 == ap_block_pp2_stage0_11001)
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_5_full_dsp_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_4_max_dsp_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mux_325_32_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 3 seconds. CPU system time: 0 seconds. Elapsed time: 8.934 seconds; current allocated memory: 288.903 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_0_0' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigAem' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_0_1' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigBew' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_0_2' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigCeG' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_0_3' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigDeQ' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_0_4' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigEe0' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_1_0' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigFfa' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_1_1' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigGfk' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_1_2' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigHfu' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_1_3' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigIfE' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_1_4' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigJfO' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_2_0' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigKfY' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_2_1' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigLf8' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_2_2' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigMgi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_2_3' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigNgs' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_2_4' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigOgC' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_3_0' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigPgM' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_3_1' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigQgW' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_3_2' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigRg6' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_3_3' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigShg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_3_4' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigThq' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_4_0' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigUhA' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_4_1' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigVhK' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_4_2' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigWhU' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_4_3' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigXh4' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weights_4_4' to 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigYie' due to the length limit 80
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_1_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_1_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_1_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_1_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_3_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_2_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_2_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_2_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_2_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_4_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_3_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_3_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_3_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_3_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_4_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_4_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_4_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_4_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_1_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_0_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_0_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_0_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'window_buffer_1_0_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_0' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'line_buffer_1_2_13' is power-on initialization.
+INFO: [RTGEN 206-104] Estimated max fanout for 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s' is 16936 from HDL expression: (1'b0 == ap_block_pp2_stage0_11001)
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_5_full_dsp_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_4_max_dsp_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mux_144_32_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 3 seconds. CPU system time: 13 seconds. Elapsed time: 19.94 seconds; current allocated memory: 309.089 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'lenet' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'lenet/gmem' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'lenet/img' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'lenet' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'return' and 'img' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Generating core module 'ddiv_64ns_64ns_64_59_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_5_full_dsp_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_4_max_dsp_1': 25 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fptrunc_64ns_32_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_7ns_10ns_9ns_16_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sitodp_32ns_64_6_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'lenet'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 2 seconds. CPU system time: 8 seconds. Elapsed time: 11.387 seconds; current allocated memory: 328.421 MB.
+INFO: [RTMG 210-278] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_p_conv_acc_1_ram (RAM)' using auto RAMs with power-on initialization.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighbkb_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighcud_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighdEe_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weigheOg_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighfYi_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighg8j_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighhbi_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighibs_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighjbC_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighkbM_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighlbW_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighmb6_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighncg_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighocq_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighpcA_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighqcK_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighrcU_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighsc4_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weightde_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighudo_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighvdy_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighwdI_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighxdS_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighyd2_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_weighzec_rom' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_p_conv_out_1_ram (RAM)' using auto RAMs with power-on initialization.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_1ul_6ul_32ul_32ul_5ul_5ul_28ul_28ul_s_conv1_bias_rom' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_p_conv_acc_ram (RAM)' using auto RAMs with power-on initialization.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigAem_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigBew_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigCeG_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigDeQ_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigEe0_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigFfa_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigGfk_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigHfu_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigIfE_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigJfO_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigKfY_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigLf8_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigMgi_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigNgs_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigOgC_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigPgM_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigQgW_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigRg6_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigShg_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigThq_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigUhA_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigVhK_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigWhU_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigXh4_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_weigYie_rom' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_p_conv_out_ram (RAM)' using auto RAMs with power-on initialization.
+INFO: [RTMG 210-279] Implementing memory 'lenet_conv_relu_float_float_float_6ul_16ul_14ul_14ul_5ul_5ul_10ul_10ul_s_conv2_bias_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc1_weights_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc1_bias_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc2_weights_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc2_bias_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_0_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_1_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_2_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_3_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_4_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_5_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_6_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_7_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_8_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_weights_9_rom' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'lenet_fc3_bias_rom' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_out_tmp_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_out_tmp_1_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_out_tmp_2_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_img_preprocessed_0_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_conv1_relu_rst_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_pool1_rst_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_conv2_relu_rst_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_pool2_rst_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_fc1_relu_rst_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_fc2_relu_rst_ram (RAM)' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'lenet_final_rst_ram (RAM)' using auto RAMs.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 16 seconds. CPU system time: 17 seconds. Elapsed time: 40.919 seconds; current allocated memory: 354.478 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for lenet.
+INFO: [VLOG 209-307] Generating Verilog RTL for lenet.
+INFO: [HLS 200-1603] Design has MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were NOT satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 116.73 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 147 seconds. CPU system time: 40 seconds. Elapsed time: 422.241 seconds; current allocated memory: 356.206 MB.
+INFO: [HLS 200-112] Total CPU user time: 150 seconds. Total CPU system time: 41 seconds. Total elapsed time: 425.377 seconds; peak allocated memory: 967.456 MB.
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.2 (64-bit)
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: export_design -rtl verilog -format ip_catalog 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+INFO: [HLS 200-802] Generated output file lenet_hls/solution1/impl/export.zip
+INFO: [HLS 200-111] Finished Command export_design CPU user time: 4 seconds. CPU system time: 5 seconds. Elapsed time: 142.332 seconds; current allocated memory: 198.890 MB.

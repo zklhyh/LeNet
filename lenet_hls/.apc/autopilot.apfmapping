@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="param.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param.h"/>
+    <originFiles name="op.h" path="E:\lenetFPGA实现\lenet\lenet_hls\op.h"/>
+    <originFiles name="net.h" path="E:\lenetFPGA实现\lenet\lenet_hls\net.h"/>
+    <originFiles name="net.cpp" path="E:\lenetFPGA实现\lenet\lenet_hls\net.cpp"/>
+    <originFiles name="fc3_weights.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\fc3_weights.h"/>
+    <originFiles name="fc3_bias.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\fc3_bias.h"/>
+    <originFiles name="fc2_weights.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\fc2_weights.h"/>
+    <originFiles name="fc2_bias.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\fc2_bias.h"/>
+    <originFiles name="fc1_weights.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\fc1_weights.h"/>
+    <originFiles name="fc1_bias.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\fc1_bias.h"/>
+    <originFiles name="conv2_weights.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\conv2_weights.h"/>
+    <originFiles name="conv2_bias.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\conv2_bias.h"/>
+    <originFiles name="conv1_weights.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\conv1_weights.h"/>
+    <originFiles name="conv1_bias.h" path="E:\lenetFPGA实现\lenet\lenet_hls\param\conv1_bias.h"/>
+  </source>
+  <testbench>
+    <originFiles name="imgs" path="E:\lenetFPGA实现\lenet\lenet_hls\imgs"/>
+    <originFiles name="tbutils.h" path="E:\lenetFPGA实现\lenet\lenet_hls\tbutils.h"/>
+    <originFiles name="tb_net.cpp" path="E:\lenetFPGA实现\lenet\lenet_hls\tb_net.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

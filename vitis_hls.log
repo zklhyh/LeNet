@@ -1,0 +1,17 @@
+INFO: Applying HLS Y2K22 patch v1.2 for IP revision
+INFO: [HLS 200-10] Running 'D:/FPGA/Vivado2020_2/Xilinx/Vitis_HLS/2020.2/bin/unwrapped/win64.o/vitis_hls.exe'
+INFO: [HLS 200-10] For user 'abc' on host 'zkl' (Windows NT_amd64 version 6.2) on Wed Dec 10 09:59:25 +0800 2025
+INFO: [HLS 200-10] In directory 'E:/lenetFPGA实现/lenet'
+Sourcing Tcl script 'E:/lenetFPGA实现/lenet/lenet_hls/solution1/csynth.tcl'
+E:/lenetFPGA瀹炵幇/lenet/lenet_hls/solution1/csynth.tcl can't be opened.
+couldn't read file "E:/lenetFPGA瀹炵幇/lenet/lenet_hls/solution1/csynth.tcl": no such file or directory
+    while executing
+"source E:/lenetFPGA瀹炵幇/lenet/lenet_hls/solution1/csynth.tcl"
+    invoked from within
+"hls::main E:/lenetFPGA实现/lenet/lenet_hls/solution1/csynth.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 hls::main {*}$newargs"
+    (procedure "hls_proc" line 16)
+    invoked from within
+"hls_proc [info nameofexecutable] $argv"
